@@ -1,2 +1,2 @@
-cont m = 'mercado pago'
-console.log = m()
+const m = 'mercado pago'
+console.log(m)
